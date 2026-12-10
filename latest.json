@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "notes": "- Log in to your dealer group: everyone has their own login, owners and admins invite people and choose which stores they see.\n- The group's Metricool key is kept safely in the group; people post through it without seeing it.\n- Approvals record who approved.\n- Your files now live in Documents/Showroom Studio, so updates never touch them.\n- Works on Windows too (speech to text, face finding and iPhone photos without a Mac).\n- Connect your AI: use a Claude, ChatGPT or Google (Gemini) account.\n- The app updates itself when a new version is out.\n- Customers' faces and real license plates are pixelated automatically (dealer tags are left alone). Tick \"Customers in this video agreed to be filmed\" for interviews, and fix any face or plate in the editor's new Blur tab.",
-  "sha256": "03f4dcc851265e033e19c0609e2f912607f4e164bef75988c8ed22047e13d67a",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/app-0.7.0.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/Showroom-Studio-Windows.exe"
+  "version": "0.7.1",
+  "notes": "- Showroom Studio now opens in its own window, with its own icon in the Dock or taskbar, instead of a browser tab. Closing the window doesn't stop a video that's being made.\n- Links to Facebook, YouTube and other sites still open in your web browser. View \u2192 Open in your web browser shows the app in a browser tab if you ever need it.",
+  "sha256": "db21d8e9b8f9bd8b2b7e9d753042bcd19b2a2da0bd97e24d672372e091ed2624",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.1/app-0.7.1.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.1/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.1/Showroom-Studio-Windows.exe"
 }
