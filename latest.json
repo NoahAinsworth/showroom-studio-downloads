@@ -1,0 +1,8 @@
+{
+  "version": "0.7.0",
+  "notes": "- Log in to your dealer group: everyone has their own login, owners and admins invite people and choose which stores they see.\n- The group's Metricool key is kept safely in the group; people post through it without seeing it.\n- Approvals record who approved.\n- Your files now live in Documents/Showroom Studio, so updates never touch them.\n- Works on Windows too (speech to text, face finding and iPhone photos without a Mac).\n- Connect your AI: use a Claude, ChatGPT or Google (Gemini) account.\n- The app updates itself when a new version is out.\n- Customers' faces and real license plates are pixelated automatically (dealer tags are left alone). Tick \"Customers in this video agreed to be filmed\" for interviews, and fix any face or plate in the editor's new Blur tab.",
+  "sha256": "03f4dcc851265e033e19c0609e2f912607f4e164bef75988c8ed22047e13d67a",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/app-0.7.0.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.7.0/Showroom-Studio-Windows.exe"
+}
