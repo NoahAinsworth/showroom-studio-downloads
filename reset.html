@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showroom Studio · New password</title>
+<link rel="icon" href="img/favicon-64.png">
+<style>
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f7fa; color: #0b1b2b; display: grid; place-items: center; min-height: 100vh; }
+  .card { background: #fff; border: 1px solid #e3e8ef; border-radius: 18px; padding: 30px; width: min(400px, 92vw); }
+  img { height: 34px; margin-bottom: 14px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  p { color: #5b6b80; margin: 0 0 16px; }
+  label { font-weight: 600; font-size: 14px; display: block; margin: 10px 0 4px; }
+  input { width: 100%; box-sizing: border-box; padding: 11px 12px; border: 1px solid #cfd8e3; border-radius: 10px; font-size: 16px; }
+  button { margin-top: 16px; width: 100%; padding: 12px; border: 0; border-radius: 12px; background: #0b1b2b; color: #fff; font-weight: 700; font-size: 16px; cursor: pointer; }
+  button:disabled { opacity: .5; }
+  #msg { margin-top: 14px; font-size: 15px; }
+  .bad { color: #c0362c; } .good { color: #1d7a3e; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="img/showroom-studio-logo.png" alt="Showroom Studio">
+  <h1>Choose a new password</h1>
+  <p>For your Showroom Studio login. At least 8 characters.</p>
+  <form id="f">
+    <label for="p1">New password</label><input id="p1" type="password" autocomplete="new-password" minlength="8" required>
+    <label for="p2">Type it again</label><input id="p2" type="password" autocomplete="new-password" minlength="8" required>
+    <button id="go" disabled>Save new password</button>
+  </form>
+  <div id="msg">Checking your reset link…</div>
+</div>
+<script type="module">
+  // The publishable key is meant to be public: the account service's own rules decide what anyone can do.
+  import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+  const sb = createClient("https://myvfdjeijjpceonrxumt.supabase.co", "sb_publishable_z_8FsOu0o2kY3g_DhUqKWA_no3yOcjh");
+  const msg = document.getElementById("msg"), go = document.getElementById("go");
+  const ready = () => { go.disabled = false; msg.textContent = ""; };
+  sb.auth.onAuthStateChange((ev, session) => { if (session && (ev === "PASSWORD_RECOVERY" || ev === "SIGNED_IN" || ev === "INITIAL_SESSION")) ready(); });
+  setTimeout(async () => {
+    const { data } = await sb.auth.getSession();
+    if (data.session) ready();
+    else { msg.className = "bad"; msg.textContent = "This reset link has expired or was already used. Use “Forgot password” in the app again."; }
+  }, 1500);
+  document.getElementById("f").onsubmit = async (e) => {
+    e.preventDefault();
+    const a = document.getElementById("p1").value, b = document.getElementById("p2").value;
+    if (a !== b) { msg.className = "bad"; msg.textContent = "The two passwords don't match."; return; }
+    go.disabled = true;
+    const { error } = await sb.auth.updateUser({ password: a });
+    if (error) { msg.className = "bad"; msg.textContent = error.message; go.disabled = false; return; }
+    await sb.auth.signOut();
+    msg.className = "good"; msg.textContent = "Saved. Log in to Showroom Studio with your new password.";
+  };
+</script>
+</body>
+</html>

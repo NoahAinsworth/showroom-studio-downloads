@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showroom Studio · Download</title>
+<meta name="description" content="Showroom Studio turns long dealership videos into finished short clips, carousels and a posting plan.">
+<link rel="icon" href="img/favicon-64.png">
+<style>
+  :root { --brand: #79B9EE; --ink: #0b1b2b; --muted: #5b6b80; --line: #e3e8ef; --bg: #f5f7fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  header { background: #fff; border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 12px; height: 72px; }
+  header img { height: 40px; }
+  .hero { text-align: center; padding: 56px 0 40px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(11,27,43,.15); }
+  h1 { font-size: 40px; margin: 18px 0 8px; letter-spacing: -.02em; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 620px; margin: 0 auto 30px; }
+  .buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .dl { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 14px; background: var(--ink); color: #fff; font-weight: 700; font-size: 17px; text-decoration: none; }
+  .dl.win { background: #1f6fd1; }
+  .dl:hover { filter: brightness(1.12); }
+  .dl svg { width: 22px; height: 22px; fill: currentColor; }
+  .ver { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  section.card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 28px; margin: 22px 0; }
+  h2 { margin: 0 0 6px; font-size: 24px; }
+  .why { color: var(--muted); margin: 0 0 18px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 18px; }
+  ol.steps > li { counter-increment: s; display: grid; grid-template-columns: 1fr 300px; gap: 18px; align-items: center; }
+  ol.steps > li::before { content: none; }
+  .txt b.n { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; margin-right: 8px; font-size: 14px; }
+  .pic { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fafbfc; }
+  .pic svg { display: block; width: 100%; height: auto; }
+  .note { font-size: 14px; color: var(--muted); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 30px 0 50px; }
+  @media (max-width: 720px) { ol.steps > li { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/showroom-studio-logo.png" alt="Showroom Studio"></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <img src="img/showroom-studio-app-icon.png" alt="">
+    <h1>Showroom Studio</h1>
+    <p class="lead">Turns a long dealership video into finished short clips, carousels and a posting plan, with your dealership's look, ready for you to approve.</p>
+    <div class="buttons">
+      <a class="dl" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/latest/download/Showroom-Studio-Mac.dmg">
+        <svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+        Download for Mac</a>
+      <a class="dl win" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/latest/download/Showroom-Studio-Windows.exe">
+        <svg viewBox="0 0 24 24"><path d="M3 5.5 10.4 4.5v7H3zM11.3 4.4 21 3v8.5h-9.7zM3 12.4h7.4v7.1L3 18.5zM11.3 12.4H21V21l-9.7-1.4z"/></svg>
+        Download for Windows</a>
+    </div>
+    <p class="ver" id="ver">Always the newest version. Mac: macOS 12 or newer (Apple chip M1 or newer is fastest). Windows 10 or 11.</p>
+  </div>
+
+  <section class="card" id="mac">
+    <h2>Installing on a Mac</h2>
+    <p class="why">The app isn't from the App Store, so the Mac asks you to say it's OK the first time. This is normal and only happens once.</p>
+    <ol class="steps">
+      <li><div class="txt"><b class="n">1</b>Open <b>Showroom-Studio-Mac.dmg</b> from your Downloads and drag <b>Showroom Studio</b> into <b>Applications</b>.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#fff"/><rect x="0" y="0" width="300" height="22" fill="#eceff3"/><circle cx="12" cy="11" r="4" fill="#ff5f57"/><circle cx="24" cy="11" r="4" fill="#febc2e"/><circle cx="36" cy="11" r="4" fill="#28c840"/><text x="150" y="15" font-size="10" text-anchor="middle" fill="#555">Showroom Studio</text><image href="img/showroom-studio-app-icon.png" x="45" y="45" width="56" height="56"/><text x="73" y="118" font-size="10" text-anchor="middle">Showroom Studio</text><path d="M115 73h60" stroke="#79B9EE" stroke-width="4" marker-end="url(#a)"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#79B9EE"/></marker></defs><rect x="195" y="47" width="52" height="52" rx="10" fill="#3d8bfd"/><text x="221" y="80" font-size="22" text-anchor="middle" fill="#fff">A</text><text x="221" y="118" font-size="10" text-anchor="middle">Applications</text></svg></div></li>
+      <li><div class="txt"><b class="n">2</b>Open <b>Showroom Studio</b> from Applications once. The Mac says it can't check it. Click <b>Done</b> (not Move to Trash).</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#e9edf2"/><rect x="60" y="12" width="180" height="128" rx="12" fill="#fff" stroke="#d5dbe3"/><image href="img/showroom-studio-app-icon.png" x="134" y="20" width="32" height="32"/><text x="150" y="66" font-size="9.5" font-weight="700" text-anchor="middle">“Showroom Studio” Not Opened</text><text x="150" y="80" font-size="7.5" text-anchor="middle" fill="#555">Apple could not verify it is free of</text><text x="150" y="90" font-size="7.5" text-anchor="middle" fill="#555">malware that may harm your Mac.</text><rect x="72" y="102" width="156" height="14" rx="5" fill="#3d8bfd"/><text x="150" y="112" font-size="8" text-anchor="middle" fill="#fff" font-weight="700">Done</text><rect x="72" y="120" width="156" height="14" rx="5" fill="#eceff3"/><text x="150" y="130" font-size="8" text-anchor="middle">Move to Trash</text><circle cx="150" cy="109" r="16" fill="none" stroke="#e5484d" stroke-width="2.5"/></svg></div></li>
+      <li><div class="txt"><b class="n">3</b>Open <b>System Settings → Privacy &amp; Security</b>, scroll down to <i>“Showroom Studio” was blocked</i> and click <b>Open Anyway</b>. Confirm with <b>Open Anyway</b> and your Mac password.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#fff"/><rect x="0" y="0" width="80" height="150" fill="#f2f4f7"/><text x="10" y="24" font-size="8" fill="#555">General</text><text x="10" y="40" font-size="8" fill="#555">Appearance</text><rect x="4" y="48" width="72" height="14" rx="4" fill="#3d8bfd"/><text x="10" y="58" font-size="8" fill="#fff">Privacy &amp; Security</text><text x="10" y="76" font-size="8" fill="#555">Desktop &amp; Dock</text><text x="92" y="22" font-size="11" font-weight="700">Privacy &amp; Security</text><text x="92" y="44" font-size="8" font-weight="700">Security</text><text x="92" y="62" font-size="7.5" fill="#444">Allow applications from</text><text x="92" y="74" font-size="7.5" fill="#444">◉ App Store &amp; Known Developers</text><rect x="88" y="86" width="204" height="38" rx="6" fill="#f7f9fb" stroke="#e3e8ef"/><text x="96" y="102" font-size="7.5">“Showroom Studio” was blocked to</text><text x="96" y="113" font-size="7.5">protect your Mac.</text><rect x="228" y="96" width="58" height="16" rx="5" fill="#eceff3" stroke="#c9d1db"/><text x="257" y="107" font-size="7.5" text-anchor="middle" font-weight="700">Open Anyway</text><circle cx="257" cy="104" r="17" fill="none" stroke="#e5484d" stroke-width="2.5"/></svg></div></li>
+      <li><div class="txt"><b class="n">4</b>A Terminal window sets the app up the first time (a few minutes; it downloads about 2&nbsp;GB). When it says <b>Done</b>, the dashboard opens in your web browser. After that, just open Showroom Studio.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#1e1e1e"/><rect width="300" height="18" fill="#3a3a3a"/><circle cx="12" cy="9" r="4" fill="#ff5f57"/><circle cx="24" cy="9" r="4" fill="#febc2e"/><circle cx="36" cy="9" r="4" fill="#28c840"/><g font-family="Menlo, monospace" font-size="8" fill="#d6d6d6"><text x="10" y="36">Setting up Showroom Studio…</text><text x="10" y="52">== Python 3.12 and the app's add-ons...</text><text x="10" y="66">== ffmpeg (cuts and exports video)...</text><text x="10" y="80">== Node (animated graphics, AI tools)...</text><text x="10" y="94">== HyperFrames and its own Chrome...</text><text x="10" y="108">== Speech-to-text model (about 1.6 GB)...</text><text x="10" y="128" fill="#7ee787">Done. Opening the dashboard...</text></g></svg></div></li>
+    </ol>
+  </section>
+
+  <section class="card" id="windows">
+    <h2>Installing on Windows</h2>
+    <p class="why">Windows warns about apps it hasn't seen many times before. This is normal and only happens once.</p>
+    <ol class="steps">
+      <li><div class="txt"><b class="n">1</b>Open <b>Showroom-Studio-Windows.exe</b> from your Downloads. If Windows says <i>“Windows protected your PC”</i>, click <b>More info</b>.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#0f5ba7"/><text x="18" y="34" font-size="15" fill="#fff" font-weight="600">Windows protected your PC</text><text x="18" y="56" font-size="8" fill="#dbe8f7">Microsoft Defender SmartScreen prevented an</text><text x="18" y="67" font-size="8" fill="#dbe8f7">unrecognized app from starting. Running this app</text><text x="18" y="78" font-size="8" fill="#dbe8f7">might put your PC at risk.</text><text x="18" y="96" font-size="8.5" fill="#fff" text-decoration="underline">More info</text><circle cx="36" cy="93" r="16" fill="none" stroke="#ffcc4d" stroke-width="2.5"/><rect x="222" y="122" width="66" height="18" fill="none" stroke="#fff"/><text x="255" y="134" font-size="8" fill="#fff" text-anchor="middle">Don't run</text></svg></div></li>
+      <li><div class="txt"><b class="n">2</b>Click <b>Run anyway</b>.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#0f5ba7"/><text x="18" y="34" font-size="15" fill="#fff" font-weight="600">Windows protected your PC</text><text x="18" y="58" font-size="8" fill="#dbe8f7">App:        Showroom-Studio-Windows.exe</text><text x="18" y="70" font-size="8" fill="#dbe8f7">Publisher: Unknown publisher</text><rect x="148" y="122" width="66" height="18" fill="none" stroke="#fff"/><text x="181" y="134" font-size="8" fill="#fff" text-anchor="middle">Run anyway</text><circle cx="181" cy="131" r="20" fill="none" stroke="#ffcc4d" stroke-width="2.5"/><rect x="222" y="122" width="66" height="18" fill="none" stroke="#fff"/><text x="255" y="134" font-size="8" fill="#fff" text-anchor="middle">Don't run</text></svg></div></li>
+      <li><div class="txt"><b class="n">3</b>Click <b>Install</b>. A window sets the app up the first time (a few minutes; it downloads about 2&nbsp;GB). Then open <b>Showroom Studio</b> from the Desktop or the Start menu; the dashboard opens in your web browser.</div>
+        <div class="pic"><svg viewBox="0 0 300 150"><rect width="300" height="150" fill="#fff"/><rect width="300" height="22" fill="#f2f4f7"/><text x="10" y="15" font-size="9">Setup - Showroom Studio</text><image href="img/showroom-studio-app-icon.png" x="16" y="36" width="40" height="40"/><text x="70" y="52" font-size="10" font-weight="700">Ready to Install</text><text x="70" y="66" font-size="8" fill="#555">Click Install to continue.</text><rect x="196" y="120" width="44" height="16" rx="3" fill="#1f6fd1"/><text x="218" y="131" font-size="8" fill="#fff" text-anchor="middle">Install</text><circle cx="218" cy="128" r="17" fill="none" stroke="#e5484d" stroke-width="2.5"/><rect x="246" y="120" width="44" height="16" rx="3" fill="#eceff3"/><text x="268" y="131" font-size="8" text-anchor="middle">Cancel</text></svg></div></li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>After installing</h2>
+    <p>Log in with the email and password your dealer group gave you (or the invite code in your email), then go to <b>Group settings → Connect your AI</b> and sign in to your Claude, ChatGPT or Google account. Your videos and files stay on your computer in <b>Documents / Showroom Studio</b>. The app updates itself when a new version is out.</p>
+    <p class="note">Forgot your password? Use “Forgot password” on the app's log-in screen, or ask your group's owner or an admin.</p>
+  </section>
+</main>
+<footer>Showroom Studio</footer>
+<script>
+  fetch("latest.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((j) => {
+    if (j && j.version) document.getElementById("ver").insertAdjacentText("afterbegin", `Version ${j.version}. `);
+  }).catch(() => {});
+</script>
+</body>
+</html>
