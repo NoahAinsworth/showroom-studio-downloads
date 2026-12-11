@@ -1,8 +1,8 @@
 {
-  "version": "0.8.9",
-  "notes": "- Several videos at once: a video where no good clips are found is skipped, and the rest carry on by themselves (it used to stop everything).\n- **Same car, several videos:** when you drop in more than one video, tick **\"These are all the same car: join them into one video\"**. They're put together in the order they were filmed (in seconds when they were filmed the same way) and the clips are made from all of it, so one short video no longer has to stand on its own.",
-  "sha256": "b0ddf4c8ce09841288cd1ec8c570bc3fdbdc7f168b5e608fd986b1821061bb47",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.9/app-0.8.9.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.9/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.9/Showroom-Studio-Windows.exe"
+  "version": "0.9.0",
+  "notes": "- **Cancel a video** while it's being made: press **\u2715 Cancel this video** on the Progress card. It stops right away and everything it had made so far goes to the Deleted folder. The videos go back on the New video form (still joined if they were), so you can change something and press Make clips again. If other videos are waiting, they carry on by themselves, or tick the box to cancel them too.",
+  "sha256": "f2cf768250878e3729b6879440bc8c7842ac5c8999809a7e92812a78cc62d177",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/app-0.9.0.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/Showroom-Studio-Windows.exe"
 }
