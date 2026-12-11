@@ -1,8 +1,8 @@
 {
-  "version": "0.8.2",
-  "notes": "- B-roll is used only when you add it or choose it from the Library for that video (plus quiet moments from the video itself). To let the AI pick any Library shot again, turn on \"Let the AI use any Library B-roll\" in Settings.\n- The Progress card shows a bar for each step of the edit, how long each step took, and a timer for the whole edit.\n- The Music box on New video now starts on \"No music\". Pick a song, or \"Let the AI choose\", when you want music.\n- Drop several videos into the Editor at once: each one becomes its own set of clips, one after another.\n- A video with almost no talking is now skipped with a note, and the rest of the videos keep going (before, it stopped them all).\n- B-roll you add while using a Google Drive link is now really used in those videos. Each B-roll file has a Remove button, and the same file no longer shows twice.\n- Switching dealerships starts a fresh New video form.\n- Ranked videos: each car or brand that's named shows a real photo, cut out from its background. Items drop into the chart only after their tier is said.\n- The menu bar had two View menus: \"Open in your web browser\" is now under its own Browser menu.\n- Creating a login: an eye button to see your password, and a Verify password line that shows whether the two match.",
-  "sha256": "f6069cb954f056670a811e7cd871780801cd4a4fc26596b15b0a901f948e28e1",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.2/app-0.8.2.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.2/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.2/Showroom-Studio-Windows.exe"
+  "version": "0.8.3",
+  "notes": "- If making clips stops partway (the computer ran out of space, it was restarted, or the AI hit its limit), the button now says \"Continue making clips\". It picks up where it stopped, and the steps already done aren't done again.\n- Running out of disk space while making clips now says so in plain words, instead of \"Unexpected problem\".",
+  "sha256": "b0e46da35b5cb3487d422fddc726bc1fe60bc5333cdbfab13f620aa9a1c3fd27",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/app-0.8.3.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/Showroom-Studio-Windows.exe"
 }
