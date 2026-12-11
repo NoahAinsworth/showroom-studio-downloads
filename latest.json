@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "notes": "- **Cancel a video** while it's being made: press **\u2715 Cancel this video** on the Progress card. It stops right away and everything it had made so far goes to the Deleted folder. The videos go back on the New video form (still joined if they were), so you can change something and press Make clips again. If other videos are waiting, they carry on by themselves, or tick the box to cancel them too.",
-  "sha256": "f2cf768250878e3729b6879440bc8c7842ac5c8999809a7e92812a78cc62d177",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/app-0.9.0.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.0/Showroom-Studio-Windows.exe"
+  "version": "0.9.1",
+  "notes": "- **No more half-empty split screens.** When one person walked around while talking, the app could count them twice and split the screen between \"two people\", leaving one half showing sky or the lot. A split screen now needs two real people seen side by side.",
+  "sha256": "d7695994dc06115b6fc5fd876a6bb2aa40c97dd3e8e5b48f0eb0591454a76267",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/app-0.9.1.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/Showroom-Studio-Windows.exe"
 }
