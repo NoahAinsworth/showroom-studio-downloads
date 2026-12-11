@@ -1,8 +1,8 @@
 {
-  "version": "0.8.5",
-  "notes": "- Safer: only the Showroom Studio app on this computer can use it. A website open in your browser can't reach it.",
-  "sha256": "ba2ee957769518a7d6d8cfca45e6c94f9f9ca4233a9f7eb5869ee7dd3a3f6d08",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.5/app-0.8.5.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.5/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.5/Showroom-Studio-Windows.exe"
+  "version": "0.8.6",
+  "notes": "- Fixed: on some Macs, videos dragged in after the last update said \"couldn't be opened as a video\". The app opened from the Dock couldn't find the video tools (and Claude or Codex) installed on the Mac. It now finds them.",
+  "sha256": "ecb03a10a79acb1dd847d61daa369c502f0bb78591f19978fdbc45e4ad0a9b9a",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.6/app-0.8.6.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.6/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.6/Showroom-Studio-Windows.exe"
 }
