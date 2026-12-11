@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
-  "notes": "- If making clips stops partway (the computer ran out of space, it was restarted, or the AI hit its limit), the button now says \"Continue making clips\". It picks up where it stopped, and the steps already done aren't done again.\n- Running out of disk space while making clips now says so in plain words, instead of \"Unexpected problem\".",
-  "sha256": "b0e46da35b5cb3487d422fddc726bc1fe60bc5333cdbfab13f620aa9a1c3fd27",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/app-0.8.3.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.3/Showroom-Studio-Windows.exe"
+  "version": "0.8.4",
+  "notes": "- New computers whose Documents folder syncs to iCloud keep Showroom Studio's files in Movies/Showroom Studio, which stays on the computer. iCloud would otherwise upload every video and could move files away when the disk is nearly full.\n- On a Mac whose Documents folder syncs to iCloud, macOS can move files up to iCloud to save space. The app now brings its own files back when it starts, and if a page can't read one, it says so in plain words instead of failing.",
+  "sha256": "ee83ea2138b59039e8d749fc0cf4bc4d82434ba2c88230899fff0034d91fbf69",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.4/app-0.8.4.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.4/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.8.4/Showroom-Studio-Windows.exe"
 }
