@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
-  "notes": "- **No more half-empty split screens.** When one person walked around while talking, the app could count them twice and split the screen between \"two people\", leaving one half showing sky or the lot. A split screen now needs two real people seen side by side.",
-  "sha256": "d7695994dc06115b6fc5fd876a6bb2aa40c97dd3e8e5b48f0eb0591454a76267",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/app-0.9.1.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.1/Showroom-Studio-Windows.exe"
+  "version": "0.9.2",
+  "notes": "- **New caption look:** the word being said now sits on a rounded box in your brand color (with black or white text, whichever reads better), and the spaces between words are a little wider. AI-made graphics designs follow it too. To go back to the old look (thick outline, the word in your brand color), set **Caption look** to Outline in Settings \u2192 Brand.\n- **Pick the cover (thumbnail):** press **Change cover** in the Approve box (or **Cover** in the clip editor) to see a few good frames from the clip (sharp ones: the hook, the car, the price, and moments spread through it) or slide to any moment. The chosen cover is sent to Metricool with the post, and stays when you re-render the clip.",
+  "sha256": "6fac892a7bf6a02611e352f68e65f268d6d50cc81f2aa73b028033b404cd7bc9",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.2/app-0.9.2.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.2/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.2/Showroom-Studio-Windows.exe"
 }
