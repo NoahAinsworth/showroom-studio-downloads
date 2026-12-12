@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
-  "notes": "- **Cleaner sidebar and custom icons:** the sidebar is now grouped into **Create**, **Publish**, and **Manage**, with matching black icons.\n- **Easier video format switching:** pick **Short clips**, **Cinematic montage**, or **Long Form 16:9** right at the top of New video; Style & pacing only shows Styles that match the format you chose.\n- **Trends upgrades:** add extra B-roll or photos from your **Library** right in Step 2, give direction in the visible **\"Anything special for this trend?\"** box, and enjoy the same stepped layout as the Editor tab.\n- **Easier clip review & progress bar:** filter clips by status, expand/collapse long captions, and see a slim progress bar across every tab while clips are being made.\n- **Polish & fixes:** renamed **Critique** to **Ask AI** in the clip editor, fixed dark-mode B-roll cards and Select/Split buttons in the clip editor, made `+N more` clickable in Scheduling's Month view, added `Escape` closing to popups, and fixed a Windows crash in the Monthly PDF report.",
-  "sha256": "0b39756e79b48dbdcbdf935336a4c26b6441d3f0ed087b9cadd64fb2e96815c1",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.3/app-0.9.3.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.3/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.3/Showroom-Studio-Windows.exe"
+  "version": "0.9.4",
+  "notes": "- **Progress stays on its own dealership:** making a video, trend, or carousel in one dealership no longer shows its progress bar when you switch to another dealership.\n- **Remove burned-in text (\"POV:\"):** in the clip editor's **Blur** tab, draw a box over baked-in text and pick **Cover black (POV bar)** or **Erase text (blend)** to remove it cleanly when you render.\n- **Smooth blend / fade transitions:** ask for a fade or blend between shots in **Trends** (*\"Anything special for this trend?\"*), in the clip editor's **Ask AI** box, or with the **Blend / fade in** switch on any piece.\n- **Ask AI can edit overlays & Trends can reuse meme clips:** **Ask AI** can now rewrite, add, or remove on-screen text overlays directly, and **Trends** has an optional **\"Allow reusing shots from the trend video\"** checkbox for meme/movie punchlines.",
+  "sha256": "099c3f64b3a017a78436eb31ff61b5de278a893ce43d6c2ae7041ea5dc81bb86",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.4/app-0.9.4.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.4/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.4/Showroom-Studio-Windows.exe"
 }
