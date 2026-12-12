@@ -1,8 +1,8 @@
 {
-  "version": "0.9.5",
-  "notes": "- **Full \"baby CapCut\" AI Editor parity:** **Ask AI** in the clip editor now has every tool you have on the timeline \u2014 split, trim, reorder, and delete pieces, chain a split + smooth crossfade automatically, adjust captions (split, merge, timing), add/edit/remove Library B-roll (including PiP) and music, add/remove blur or black POV-cover boxes, and keep your exact quoted wording for hooks and POV lines.\n- **Adjustable blend duration:** pick the exact crossfade length (`0.2s\u20131.2s`) right next to the **Blend / fade in** switch on any piece.",
-  "sha256": "5832c8cdc226dff6b0b25e15937712774100c1297539e96eedca3a57b4eb30a6",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.5/app-0.9.5.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.5/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.5/Showroom-Studio-Windows.exe"
+  "version": "0.9.6",
+  "notes": "- **Clip Editor fixes & baby-CapCut upgrades:** fixed the video starting muted even when **Sound** was checked, fixed AI-added black POV cover boxes so they land on the exact right coordinates, synced caption/overlay timestamps across crossfade blends, added a **live Ranked tier-chart preview** right on the video screen, added a **Raw** before/after toggle, and added timeline **`\u2726` blend badges** and a clickable **Blur / Cover** lane.\n- **Visual sight for Ask AI + Model selector:** **Ask AI** now sees timestamped preview frames of your clip (and the preview video with sound on Gemini) so it can spot visual cuts and burned-in `\"POV:\"` bars; **Trends** now keep each shot as its own piece and transcribe spoken audio; and **Settings \u2192 Connect your AI** lets you set a specific **Model** per engine (Claude, Codex, Gemini) and shows which model ran in Test & Compare.\n- **Analytics & Scheduling polish:** replaced native emojis/symbols with crisp matching SVG icons across Analytics and Scheduling, and added a 1-click **\"Include / Skip\"** checkbox per clip (plus **Select all / None**) inside **Approve week**.\n- **Dealership-tinted ambient background:** added a subtle, slow-drifting gradient aura behind the cards that automatically adapts to the selected dealership's brand color.",
+  "sha256": "b8d88be683ff5a72f3472531d79fdf48341cdca5d2245ec5472f7b81901e3d0e",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.6/app-0.9.6.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.6/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.6/Showroom-Studio-Windows.exe"
 }
