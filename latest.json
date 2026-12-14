@@ -1,8 +1,8 @@
 {
-  "version": "0.9.10",
-  "notes": "- Windows background jobs now request a hidden console. Connect still opens a sign-in window and handles paths with spaces.\n- Fixed Ask AI in the clip editor so you can preview suggested changes before accepting them.\n- Editing stays with your selected AI account. If you reach a limit, you can retry or choose another account yourself.\n- In Connect your AI, you can opt in to sharing up to 12 unblurred frames for moment selection.\n- Ask AI can optionally provide Gemini with the original picture and sound from retained cuts up to two minutes long. This experimental preview excludes blur, overlays and added music. Playback depends on the connected tool.",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/app-0.9.10.zip",
-  "sha256": "0fb5aae7133470d6fec635f6f48195c7c8f124b7f3e0c6c0f112cbdc89ec76fa",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/Showroom-Studio-Windows.exe"
+  "version": "0.9.11",
+  "notes": "- Choose Custom Schedule on a finished video or carousel to set times for each platform. Auto Schedule finds open slots for carousels. Review before approving.\n- Test calendar access in Group settings. Showroom verifies store links and explains Metricool access issues.\n- Try Talking Head, compare suggested edits at the same moment, and preview five caption looks in Brand look.\n- Smart Match pairs your opening with a trend ending and soundtrack. Adjust the split, caption style, placement and timing before saving a draft.\n- Improved HDR phone footage conversion for standard video exports and more relevant Library B-roll suggestions.",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/app-0.9.11.zip",
+  "sha256": "10a4013008f3ff083c88264b41eb543f3ab1efb379639f05aebff85e1971e7a2",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/Showroom-Studio-Windows.exe"
 }
