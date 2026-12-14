@@ -1,8 +1,8 @@
 {
-  "version": "0.9.11",
-  "notes": "- Choose Custom Schedule on a finished video or carousel to set times for each platform. Auto Schedule finds open slots for carousels. Review before approving.\n- Test calendar access in Group settings. Showroom verifies store links and explains Metricool access issues.\n- Try Talking Head, compare suggested edits at the same moment, and preview five caption looks in Brand look.\n- Smart Match pairs your opening with a trend ending and soundtrack. Adjust the split, caption style, placement and timing before saving a draft.\n- Improved HDR phone footage conversion for standard video exports and more relevant Library B-roll suggestions.",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/app-0.9.11.zip",
-  "sha256": "10a4013008f3ff083c88264b41eb543f3ab1efb379639f05aebff85e1971e7a2",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.11/Showroom-Studio-Windows.exe"
+  "version": "0.9.12",
+  "notes": "- Search projects and filter clips by draft, review, ready, scheduled or posted status. Clear filters in one click.\n- Start with your footage and preview editing styles, including Talking Head. Press F in the editor to expand playback and Escape to return.\n- Auto Schedule now finds open slots for videos too. Switch to Custom Schedule if no slots are available. Review times before approving and confirm before replacing different times across platforms.",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.12/app-0.9.12.zip",
+  "sha256": "a7b6c321517b64bcb634185efec4e457c5262ad5e7e3bbb3859adff9b5ac6b32",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.12/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.12/Showroom-Studio-Windows.exe"
 }
