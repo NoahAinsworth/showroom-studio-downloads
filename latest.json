@@ -1,8 +1,8 @@
 {
-  "version": "0.9.9",
-  "notes": "- **Instagram Trial Reels Lab (new Publish \u2192 Trial Reels tab):** pick any finished clip to generate **3 cold-audience hook variants** (**Contrarian**, **Curiosity Gap**, **Direct Value**) with the exact same video body, edit & render each variant, schedule directly as an Instagram **Trial Reel** via Metricool (`Manual` or `Auto-share` graduation \u2014 also available as a **Trial** checkbox in the **Approve** box), and track which hook angle wins after 24\u201348 hours.\n- **Copy a trend consolidated into Editor:** **Trends** is now the 4th pill right inside **Editor \u2192 New video** (`Short clips | Cinematic montage | Long Form 16:9 | Copy a trend`), freeing up a cleaner sidebar for **Trial Reels**.\n- **Smarter Trend Copier:** transcribes spoken dialogue in reference trend videos with Whisper so meme/dialogue trends match word-for-word, supports **description-only** remakes (no reference video required), supports per-shot spoken audio (`keep_audio`), snaps music-trend cuts to song beats (`beats.py`), and automatically adds a black cover box over burned-in `\"POV:\"` bars on reused trend shots.\n- **Default Style prompt polish:** aligned `DEFAULT.md` and `Car Showcase` with the rounded-box caption look and smooth crossfades.",
-  "sha256": "fa00ce554ce77ef96a8b640f527c97dc184ce1eedef3d80fa2b3fd1b2de301ae",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.9/app-0.9.9.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.9/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.9/Showroom-Studio-Windows.exe"
+  "version": "0.9.10",
+  "notes": "- Windows background jobs now request a hidden console. Connect still opens a sign-in window and handles paths with spaces.\n- Fixed Ask AI in the clip editor so you can preview suggested changes before accepting them.\n- Editing stays with your selected AI account. If you reach a limit, you can retry or choose another account yourself.\n- In Connect your AI, you can opt in to sharing up to 12 unblurred frames for moment selection.\n- Ask AI can optionally provide Gemini with the original picture and sound from retained cuts up to two minutes long. This experimental preview excludes blur, overlays and added music. Playback depends on the connected tool.",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/app-0.9.10.zip",
+  "sha256": "0fb5aae7133470d6fec635f6f48195c7c8f124b7f3e0c6c0f112cbdc89ec76fa",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.10/Showroom-Studio-Windows.exe"
 }
