@@ -1,8 +1,8 @@
 {
-  "version": "0.9.14",
-  "notes": "- Connect opens Claude\u2019s sign-in flow directly so you can skip the terminal theme picker.\n- Start trends and carousels without naming them. Keep editing notes close to the footage and open extra settings only when needed.\n- Compare on a clip now asks which accounts should receive the text, brief and store context. It leaves your editing account unchanged.\n- Trend titles can follow the reference lettering or use a font you pick. Smart Match has a separate title font selector. Store end cards keep their own font.\n- AI sign-in and limit messages now apply to the account you selected. The installation check accepts any supported AI client.",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.14/app-0.9.14.zip",
-  "sha256": "b05523a7072ed341b7433f360d246fd9b3271489278417ae5711c215cb472783",
+  "version": "0.9.15",
+  "notes": "- Drop finished videos into Scheduling. Review suggested platforms, titles, caption, hashtags and a first comment before choosing automatic or custom times. Your video stays unchanged.\n- Describe the cut you want and choose one highlight or up to three or five clips per source.\n- Drop photos alongside videos or save them in the Library. Cinematic edits can use selected Library photos and clips, with your direction guiding the opening and shot choices.",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.15/app-0.9.15.zip",
+  "sha256": "f8714664af69deeb5613398b1a049f0d38fabbd10690a7079bc584457adc2228",
   "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.14/Showroom-Studio-Windows.exe"
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.15/Showroom-Studio-Windows.exe"
 }
