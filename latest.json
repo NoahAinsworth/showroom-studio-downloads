@@ -1,8 +1,8 @@
 {
-  "version": "0.9.13",
-  "notes": "- Calendar posts show the clip's picture, large in Week and small in Month, so you can tell clips apart.\n- The Approve box shows how each post will look on TikTok, Instagram, YouTube and Facebook. It updates as you type.\n- Analytics has a Top posts row: your five most viewed posts as pictures. Click one to open it.\n- The Editor page starts with four buttons: Short clips, Cinematic montage, Long Form and Copy a trend.\n- The clip editor has a new darker look. The transcript sits beside the video, Play is on the timeline, and side sections fold when you click their heading.\n- Ranked videos can look for missing photos with your selected Claude, Codex or Gemini account. If web search is unavailable, missing pictures appear as name cards.\n- Choose Continuous photo to split a panorama or blend multiple photos across 2\u201310 slides. Reorder photos, preview the boundaries, and write your caption before scheduling.\n- Tell the carousel builder what to say before it suggests topics or writes slides and captions. You can also set the exact cover headline for videos, photos or a mix of both.",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/app-0.9.13.zip",
-  "sha256": "2ece971445fb8007971f17aa0b1caec148e21864ad3156d395c658d17b0ae58e",
+  "version": "0.9.14",
+  "notes": "- Connect opens Claude\u2019s sign-in flow directly so you can skip the terminal theme picker.\n- Start trends and carousels without naming them. Keep editing notes close to the footage and open extra settings only when needed.\n- Compare on a clip now asks which accounts should receive the text, brief and store context. It leaves your editing account unchanged.\n- Trend titles can follow the reference lettering or use a font you pick. Smart Match has a separate title font selector. Store end cards keep their own font.\n- AI sign-in and limit messages now apply to the account you selected. The installation check accepts any supported AI client.",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.14/app-0.9.14.zip",
+  "sha256": "b05523a7072ed341b7433f360d246fd9b3271489278417ae5711c215cb472783",
   "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/Showroom-Studio-Windows.exe"
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.14/Showroom-Studio-Windows.exe"
 }

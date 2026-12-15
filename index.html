@@ -47,14 +47,14 @@
     <h1>Showroom Studio</h1>
     <p class="lead">Turns a long dealership video into finished short clips, carousels and a posting plan, with your dealership's look, ready for you to approve.</p>
     <div class="buttons">
-      <a class="dl" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/latest/download/Showroom-Studio-Mac.dmg">
+      <a class="dl" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/Showroom-Studio-Mac.dmg">
         <svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
         Download for Mac</a>
-      <a class="dl win" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/latest/download/Showroom-Studio-Windows.exe">
+      <a class="dl win" href="https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.14/Showroom-Studio-Windows.exe">
         <svg viewBox="0 0 24 24"><path d="M3 5.5 10.4 4.5v7H3zM11.3 4.4 21 3v8.5h-9.7zM3 12.4h7.4v7.1L3 18.5zM11.3 12.4H21V21l-9.7-1.4z"/></svg>
         Download for Windows</a>
     </div>
-    <p class="ver" id="ver">Always the newest version. Mac: macOS 12 or newer (Apple chip M1 or newer is fastest). Windows 10 or 11.</p>
+    <p class="ver" id="ver">New Mac installs start on 0.9.13. Open the app to update. Mac: macOS 12 or newer (Apple chip M1 or newer is fastest). Windows 10 or 11.</p>
   </div>
 
   <section class="card" id="mac">
@@ -94,6 +94,11 @@
 <footer>Showroom Studio</footer>
 <script>
   fetch("latest.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((j) => {
+    if (j && j.mac && j.windows) {
+      document.querySelector("a.dl").href = j.mac;
+      document.querySelector("a.dl.win").href = j.windows;
+      if (j.mac.includes("/v" + j.version + "/")) document.getElementById("ver").textContent = document.getElementById("ver").textContent.replace("New Mac installs start on 0.9.13. Open the app to update. ", "");
+    }
     if (j && j.version) document.getElementById("ver").insertAdjacentText("afterbegin", `Version ${j.version}. `);
   }).catch(() => {});
 </script>
