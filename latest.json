@@ -1,8 +1,8 @@
 {
-  "version": "0.9.15",
-  "notes": "- Drop finished videos into Scheduling. Review suggested platforms, titles, caption, hashtags and a first comment before choosing automatic or custom times. Your video stays unchanged.\n- Describe the cut you want and choose one highlight or up to three or five clips per source.\n- Drop photos alongside videos or save them in the Library. Cinematic edits can use selected Library photos and clips, with your direction guiding the opening and shot choices.",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.15/app-0.9.15.zip",
-  "sha256": "f8714664af69deeb5613398b1a049f0d38fabbd10690a7079bc584457adc2228",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.13/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.15/Showroom-Studio-Windows.exe"
+  "version": "0.9.16",
+  "notes": "- Remove finished videos you uploaded to Scheduling but haven't scheduled, one at a time or all drafts at once. They move to the Deleted folder. Handy when a video went to the wrong dealership.",
+  "sha256": "6a1d4384a12e9615bf7469b9d45689139a70982dbe9af4730ef093ffb6b06a53",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.16/app-0.9.16.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.16/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.9.16/Showroom-Studio-Windows.exe"
 }
