@@ -1,8 +1,8 @@
 {
-  "version": "0.10.0",
-  "notes": "Meet Studio chat, new brand controls and scheduling from chat. A 30-second tour shows you how after updating.",
-  "sha256": "e75677ae1b9a6f915446705fc0150eb9b62f422fb505fdf907d074cf37cf318a",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.0/app-0.10.0.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.0/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.0/Showroom-Studio-Windows.exe"
+  "version": "0.10.1",
+  "notes": "Create in Studio. Find your videos in Projects, then edit in chat, open Deep Edit or schedule. The 30-second tour is included.",
+  "sha256": "01ef56edc95d68d450d9f968dd0db4f27532920c8d81bdc255aeacbac750a6cd",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/app-0.10.1.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/Showroom-Studio-Windows.exe"
 }
