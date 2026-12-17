@@ -1,8 +1,8 @@
 {
-  "version": "0.10.1",
-  "notes": "Create in Studio. Find your videos in Projects, then edit in chat, open Deep Edit or schedule. The 30-second tour is included.",
-  "sha256": "01ef56edc95d68d450d9f968dd0db4f27532920c8d81bdc255aeacbac750a6cd",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/app-0.10.1.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.1/Showroom-Studio-Windows.exe"
+  "version": "0.10.3",
+  "notes": "Drop media anywhere in chat. Video uploads need less space. Try clean thumbnails, model switching, one-word captions and separate fonts.",
+  "sha256": "34110914c4d9401796eed024cd181bc128a6ffb4a03c1750e5b1f385a0c13fe3",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.3/app-0.10.3.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.3/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.3/Showroom-Studio-Windows.exe"
 }
