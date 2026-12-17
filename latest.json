@@ -1,8 +1,8 @@
 {
-  "version": "0.10.4",
-  "notes": "Refine a pitch in chat without uploading again. Ask for a different opening or a shorter cut. Your draft stays with the chat.",
-  "sha256": "efb36e0e273eb425e94ad406fbdeac4bb401f0164b25e982ac7d235d1ebf1473",
-  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.4/app-0.10.4.zip",
-  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.4/Showroom-Studio-Mac.dmg",
-  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.4/Showroom-Studio-Windows.exe"
+  "version": "0.10.5",
+  "notes": "Long 4K edits handle jump cuts better. Track progress and retry in chat. The library and editor respond faster.",
+  "sha256": "0bbc968b4b6b8086cc4aba4f1d9b2d37a5db080a8b113de72ea93c3abb1bbce4",
+  "app_zip": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.5/app-0.10.5.zip",
+  "mac": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.5/Showroom-Studio-Mac.dmg",
+  "windows": "https://github.com/NoahAinsworth/showroom-studio-downloads/releases/download/v0.10.5/Showroom-Studio-Windows.exe"
 }
